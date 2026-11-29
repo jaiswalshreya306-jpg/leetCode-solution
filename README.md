@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1302-deepest-leaves-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1302-deepest-leaves-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1302-deepest-leaves-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1302-deepest-leaves-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1302-deepest-leaves-sum) |
 ## Binary Tree
 |  |
 | ------- |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1302-deepest-leaves-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1302-deepest-leaves-sum) |
 ## Database
 |  |
 | ------- |
