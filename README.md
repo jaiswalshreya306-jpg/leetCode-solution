@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0004-median-of-two-sorted-arrays) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 ## Stack
 |  |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0021-merge-two-sorted-lists) |
 | [0061-rotate-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0160-intersection-of-two-linked-lists) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
@@ -331,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 <!---LeetCode Topics End-->
