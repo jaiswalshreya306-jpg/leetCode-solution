@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
@@ -340,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
