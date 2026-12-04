@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0389-find-the-difference](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0389-find-the-difference) |
 | [1446-consecutive-characters](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1446-consecutive-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0965-univalued-binary-tree) |
@@ -348,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1382-balance-a-binary-search-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
