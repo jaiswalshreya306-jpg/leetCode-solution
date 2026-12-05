@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0672-bulb-switcher-ii) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -349,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1382-balance-a-binary-search-tree) |
