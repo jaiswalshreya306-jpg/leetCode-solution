@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0989-add-to-array-form-of-integer) |
 | [1137-n-th-tribonacci-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1137-n-th-tribonacci-number) |
 | [1518-water-bottles](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1518-water-bottles) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0234-palindrome-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0328-odd-even-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
