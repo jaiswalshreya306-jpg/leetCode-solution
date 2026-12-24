@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0319-bulb-switcher) |
+| [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
 | [0672-bulb-switcher-ii](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0672-bulb-switcher-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0989-add-to-array-form-of-integer) |
 | [1137-n-th-tribonacci-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1137-n-th-tribonacci-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1518-water-bottles) |
 ## Brainteaser
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0389-find-the-difference](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0389-find-the-difference) |
+| [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
 | [1446-consecutive-characters](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1446-consecutive-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 ## Counting
