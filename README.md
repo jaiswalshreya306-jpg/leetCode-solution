@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1518-water-bottles) |
@@ -430,4 +432,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
