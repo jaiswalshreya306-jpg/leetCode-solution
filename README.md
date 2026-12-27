@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0257-binary-tree-paths) |
 | [0389-find-the-difference](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
+| [0434-number-of-segments-in-a-string](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0434-number-of-segments-in-a-string) |
 | [1446-consecutive-characters](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1446-consecutive-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 ## Counting
