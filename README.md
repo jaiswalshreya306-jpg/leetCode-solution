@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0287-find-the-duplicate-number) |
+| [0500-keyboard-row](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0500-keyboard-row) |
 | [0704-binary-search](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0389-find-the-difference) |
+| [0500-keyboard-row](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0500-keyboard-row) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 ## Binary Search
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0389-find-the-difference) |
 | [0415-add-strings](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0434-number-of-segments-in-a-string) |
+| [0500-keyboard-row](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0500-keyboard-row) |
 | [1446-consecutive-characters](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1446-consecutive-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 ## Counting
