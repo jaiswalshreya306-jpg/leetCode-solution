@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0287-find-the-duplicate-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -440,4 +441,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0258-add-digits) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/jaiswalshreya306-jpg/leetCode-solution/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
