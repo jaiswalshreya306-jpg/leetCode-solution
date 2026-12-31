@@ -3,34 +3,42 @@ import java.util.*;
 
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        List<Integer> ans = new ArrayList<>();
+        int m = matrix.length;
+        int n = matrix[0].length;
+        List<Integer> result = new ArrayList<>();
 
-        int top = 0, bottom = matrix.length - 1;
-        int left = 0, right = matrix[0].length - 1;
+        int startingRow = 0;
+        int endingRow = m - 1;
+        int startingCol = 0;
+        int endingCol = n - 1;
 
-        while (top <= bottom && left <= right) {
+        while (startingRow <= endingRow && startingCol <= endingCol) {
 
-            for (int i = left; i <= right; i++)
-                ans.add(matrix[top][i]);
-            top++;
+            for (int col = startingCol; col <= endingCol; col++) {
+                result.add(matrix[startingRow][col]);
+            }
+            startingRow++;
 
-            for (int i = top; i <= bottom; i++)
-                ans.add(matrix[i][right]);
-            right--;
+            for (int row = startingRow; row <= endingRow; row++) {
+                result.add(matrix[row][endingCol]);
+            }
+            endingCol--;
 
-            if (top <= bottom) {
-                for (int i = right; i >= left; i--)
-                    ans.add(matrix[bottom][i]);
-                bottom--;
+            if (startingRow <= endingRow) {
+                for (int col = endingCol; col >= startingCol; col--) {
+                    result.add(matrix[endingRow][col]);
+                }
+                endingRow--;
             }
 
-            if (left <= right) {
-                for (int i = bottom; i >= top; i--)
-                    ans.add(matrix[i][left]);
-                left++;
+            if (startingCol <= endingCol) {
+                for (int row = endingRow; row >= startingRow; row--) {
+                    result.add(matrix[row][startingCol]);
+                }
+                startingCol++;
             }
         }
 
-        return ans;
+        return result;
     }
 }
